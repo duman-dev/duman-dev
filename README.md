@@ -24,6 +24,13 @@ Active in the open-source community, contributing translations, fixes, and featu
 *  **[Bazzite Linux](https://github.com/ublue-os/bazzite/blob/main/README-TR.md)** – Created and maintained full Turkish translation (`README-TR.md`).
 *  Open to contributing to system utilities, Linux customization, and developer tools.
 
+### ☕ Coffitrack `In Progress`
+*A predictive coffee & capsule consumption tracker.*
+- **The Problem:** Running out of coffee capsules unexpectedly at the end of the month.
+- **Key Features:**
+  - Daily routine & intake hour tracking
+  - Smart depletion forecasting (alerts you before you hit the last capsule)
+  - One-tap quick logging for extra cups
 ---
 
 ### 💻 Tech Stack & Tools
